@@ -1,4 +1,4 @@
-# BioShock 3D for Android
+# <img width="72" height="72" alt="ic_bioshock3d" src="https://github.com/user-attachments/assets/75de8ccc-6331-4cd8-a964-bde2c63446db" /> BioShock 3D for Android
 
 Unofficial Android port of the 2009 BREW mobile game **BioShock 3D**. The original ARM code runs on a custom BREW runtime with full controller support.
 

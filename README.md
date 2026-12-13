@@ -25,7 +25,7 @@ Unofficial Android port of the 2009 BREW mobile game **BioShock 3D**. The origin
 
 ## Build
 
-1. Copy your own game files (`bio3d.mod`, `bio3d.mif`, `bio3d.idx`, `bio1.dat`–`bio7.dat`) to `app/src/main/assets/game/` and the sounds converted with `tools/convert_sounds.py` to `app/src/main/assets/snd/`.
+1. Copy your own game files (`bio3d.mod`, `bio3d.mif`, `bio3d.idx`, `bio1.dat`–`bio7.dat`) to `app/src/main/assets/game/` and the sounds converted with `tools/convert_sounds.py` (needs Python 3 and ffmpeg) to `app/src/main/assets/snd/`.
 2. Open the project in Android Studio (NDK r23c) and build. Target: armeabi-v7a, Android 4.1+.
 
 ## Legal

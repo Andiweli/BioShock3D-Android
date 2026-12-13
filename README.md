@@ -1,57 +1,37 @@
 # BioShock 3D for Android
 
-Unofficial Android port of **BioShock 3D**, the 2009 BREW mobile game. The original ARM game code runs on a custom BREW compatibility layer, with full controller support. Built for Android handhelds (tested on a Retroid Flip 2).
+Unofficial Android port of the 2009 BREW mobile game **BioShock 3D**. The original ARM code runs on a custom BREW runtime with full controller support.
 
 ## Features
 
-- Own BREW runtime: ARMv5TE/Thumb interpreter and implementations of IShell, IDisplay, IBitmap, IImage, sound and file APIs
-- Two game builds, detected automatically:
-  - **Classic** – 320×240 (4:3), BREW prototype of 28 Aug 2009 with LG enV release data
-  - **HD** – 800×480 (5:3), release v1.5.1.3 for the LG VX11000
-- Levels 1–4
-- Analog turning and looking with the right stick
-- Fixes and improvements over the original:
-  - view no longer snaps back to centre while walking or turning
-  - red damage glow instead of the damage bars
-  - centred menu text
-  - Start skips cutscenes
-  - no black flashes in cutscenes (soft cross-fade instead)
-  - hacking minigame mapped to the controller
+- Classic (320×240) and HD (800×480) game builds, detected automatically
+- Levels 1–4, analog turning and looking
+- Fixes: no view snap-back, damage glow instead of bars, centred menus, skippable cutscenes, no black flashes
 
 ## Controls
 
 | Controller | Action |
 |---|---|
 | Left stick | move / strafe |
-| Right stick | turn / look up and down |
+| Right stick | turn / look |
 | A, RT | confirm / attack |
-| X | use (minigame: speed up the flow) |
-| Y | weapon mode |
-| LT | plasmid mode |
-| LB | reload / EVE |
-| RB | heal / skip |
+| X | use |
+| Y / LT | weapon / plasmid mode |
+| LB / RB | reload / heal, skip |
 | L3, Select | crouch |
 | R3 | crouch (Classic) / change ammo (HD) |
 | B | back |
 | Start | skip cutscene / pause |
 
-## Game files
+## Build
 
-**No game files are included.** You need your own copy of the BREW game:
-
-- `bio3d.mod`, `bio3d.mif`, `bio3d.idx`, `bio1.dat` – `bio7.dat` → `app/src/main/assets/game/`
-- sounds converted to OGG → `app/src/main/assets/snd/` (see `tools/convert_sounds.py`)
-
-## Building
-
-- Android Studio, Android NDK r23c
-- Target: `armeabi-v7a`, minSdk 16, no AndroidX
-- Open the project, build and install
+1. Copy your own game files (`bio3d.mod`, `bio3d.mif`, `bio3d.idx`, `bio1.dat`–`bio7.dat`) to `app/src/main/assets/game/` and the sounds converted with `tools/convert_sounds.py` to `app/src/main/assets/snd/`.
+2. Open the project in Android Studio (NDK r23c) and build. Target: armeabi-v7a, Android 4.1+.
 
 ## Legal
 
-BioShock is a trademark of Take-Two Interactive Software, Inc. This is a non-commercial fan project and is not affiliated with or endorsed by Take-Two Interactive or 2K. No copyrighted game data is distributed in this repository.
+Fan project, not affiliated with Take-Two Interactive or 2K. BioShock is a trademark of Take-Two Interactive Software, Inc. No game data is included in this repository.
 
 ## License
 
-The source code in this repository is released under the [MIT License](LICENSE). The license does not cover the game, its data or any trademarks.
+Source code: [MIT](LICENSE). The game and its trademarks are not covered.

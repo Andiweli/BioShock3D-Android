@@ -1,0 +1,23 @@
+# Game data – copyrighted, never commit
+app/src/main/assets/game/
+app/src/main/assets/snd/
+*.mod
+*.mif
+*.dat
+*.idx
+*.rar
+
+# Android / Gradle
+.gradle/
+build/
+app/.cxx/
+local.properties
+.idea/
+*.iml
+captures/
+*.apk
+*.aab
+
+# Desktop test host
+host/*.o
+host/host

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BioShock 3D HD</string>
+    <string name="unpacking">Spieldaten werden beim ersten Start entpackt …</string>
+    <string name="unpack_failed">Entpacken der Spieldaten fehlgeschlagen.</string>
+    <string name="native_outdated">Achtung: Der C-Teil der App ist veraltet (C-Teil %1$d, App %2$d). In Android Studio „Build → Clean Project“ ausführen und neu bauen.</string>
+    <string name="native_outdated_old">Achtung: Der C-Teil der App stammt aus einer älteren Version. In Android Studio „Build → Clean Project“ ausführen und neu bauen.</string>
+    <string name="start_failed">Spiel konnte nicht gestartet werden (Logcat, Tag BREW).</string>
+</resources>

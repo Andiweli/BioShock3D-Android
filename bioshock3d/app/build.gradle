@@ -1,0 +1,65 @@
+plugins {
+    id 'com.android.application'
+}
+
+def appVersionCode = 102
+def appVersionName = '1.0.2'
+
+android {
+    namespace 'de.retroport.bioshock3d'
+    compileSdk 35
+    // NDK r23c is the last NDK that still supports Android 4.1 (API 16)
+    ndkVersion '23.2.8568313'
+
+    defaultConfig {
+        applicationId 'de.retroport.bioshock3d'
+        minSdk 16
+        targetSdk 35
+        versionCode appVersionCode
+        versionName appVersionName
+
+        ndk {
+            // the original game code is 32-bit ARM
+            abiFilters 'armeabi-v7a'
+        }
+        externalNativeBuild {
+            cmake {
+                // the version code forces a full rebuild of the C part for every new version
+                arguments '-DANDROID_ARM_MODE=arm', '-DANDROID_STL=none', "-DBREW_VERSION_CODE=${appVersionCode}"
+            }
+        }
+    }
+
+    externalNativeBuild {
+        cmake {
+            path 'src/main/cpp/CMakeLists.txt'
+            version '3.22.1'
+        }
+    }
+
+    buildTypes {
+        debug {
+            jniDebuggable true
+        }
+        release {
+            minifyEnabled false
+            // private project: signed with the debug key so the release APK installs directly
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    androidResources {
+        // sounds are played directly from the APK (must stay uncompressed)
+        noCompress 'ogg', 'mid'
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}

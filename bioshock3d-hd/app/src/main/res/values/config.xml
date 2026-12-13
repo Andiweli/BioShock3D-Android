@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- size of the original handset screen (sets the aspect ratio of the picture) -->
+    <integer name="screen_w">800</integer>
+    <integer name="screen_h">480</integer>
+</resources>

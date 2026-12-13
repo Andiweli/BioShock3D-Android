@@ -8,6 +8,12 @@ Unofficial Android port of the 2009 BREW mobile game **BioShock 3D**. The origin
 - Levels 1–4, analog turning and looking
 - Fixes: no view snap-back, damage glow instead of bars, centred menus, skippable cutscenes, no black flashes
 
+## Screenshots
+<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/ad07bd1a-38e1-4832-b608-9e0ae962cc37" />
+<img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/999333e2-f445-4f7e-a9ee-a04a476238d9" />
+<img width="1920" height="1080" alt="4" src="https://github.com/user-attachments/assets/1a107a0b-12c4-44d3-84ef-f0a3c1426371" />
+<img width="1920" height="1080" alt="6" src="https://github.com/user-attachments/assets/a54e9733-5bda-4417-8a36-a7211faa266b" />
+
 ## Controls
 
 | Controller | Action |
